@@ -1,0 +1,6 @@
+numpy
+opendatasets
+pandas
+matplotlib
+seaborn
+scikit-learn
